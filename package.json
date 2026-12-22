@@ -1,0 +1,21 @@
+{
+  "name": "kw10-pc",
+  "version": "1.0.0",
+  "description": "KW 10 Akun PC",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.kw10.pc",
+    "productName": "KW 10 Akun",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
